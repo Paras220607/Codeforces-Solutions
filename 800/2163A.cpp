@@ -1,5 +1,9 @@
 #include <bits/stdc++.h>
 using namespace std;
+
+//   git add 2172A.cpp
+//   git commit -m "Add codeforces solution"
+//   git push 
  
 int main()
 {
