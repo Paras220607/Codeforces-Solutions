@@ -1,3 +1,8 @@
+#python organize.py
+#git add .
+#git commit -m "Add new Codeforces solution"
+#git push origin main
+
 import os
 import re
 import json
